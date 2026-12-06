@@ -24,7 +24,7 @@ pip install langchain-core
 
 ## الكلمات اللي بتضيفها
 
-**1541 عنصراً عربياً** (الدوال: 1412، الثوابت: 129).
+**1517 عنصراً عربياً** (الدوال: 1388، الثوابت: 129).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -53,7 +53,6 @@ pip install langchain-core
 | `لانج_تشين_كور_اوتبوت_بارسيرس_أساس_أساس_جينيراتيون_اوتبوت_بارسير` | `langchain_core.output_parsers.base.BaseGenerationOutputParser` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_أساس_أساس_جينيراتيون_اوتبوت_بارسير_ينفوك` | `langchain_core.output_parsers.base.BaseGenerationOutputParser.ainvoke` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_أساس_أساس_جينيراتيون_اوتبوت_بارسير_ينفوك_2` | `langchain_core.output_parsers.base.BaseGenerationOutputParser.invoke` | دالة |
-| `لانج_تشين_كور_اوتبوت_بارسيرس_أساس_رونابل_سيرياليزابل_اتحاد_أساس_ميساج_نص_T` | `langchain_core.output_parsers.base.RunnableSerializable[Union[BaseMessage, str], ~T]` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_بيدانتيك_بيدانتيك_اوتبوت_بارسير` | `langchain_core.output_parsers.pydantic.PydanticOutputParser` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_بيدانتيك_بيدانتيك_اوتبوت_بارسير_بارس` | `langchain_core.output_parsers.pydantic.PydanticOutputParser.parse` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_بيدانتيك_بيدانتيك_اوتبوت_بارسير_بارس_نتيجة` | `langchain_core.output_parsers.pydantic.PydanticOutputParser.parse_result` | دالة |
@@ -66,7 +65,6 @@ pip install langchain-core
 | `لانج_تشين_كور_اوتبوت_بارسيرس_جسون_جسون_اوتبوت_بارسير_بارس` | `langchain_core.output_parsers.json.JsonOutputParser.parse` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_جسون_جسون_اوتبوت_بارسير_بارس_نتيجة` | `langchain_core.output_parsers.json.JsonOutputParser.parse_result` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_جسون_جسون_اوتبوت_بارسير_جلب_فورمات_ينستروكتيونس` | `langchain_core.output_parsers.json.JsonOutputParser.get_format_instructions` | دالة |
-| `لانج_تشين_كور_اوتبوت_بارسيرس_قائمة_أساس_ترانسفورم_اوتبوت_بارسير_قائمة_نص` | `langchain_core.output_parsers.list.BaseTransformOutputParser[list[str]]` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_قائمة_دروبلاستن` | `langchain_core.output_parsers.list.droplastn` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_قائمة_فاصلة_سيباراتيد_قائمة_اوتبوت_بارسير` | `langchain_core.output_parsers.list.CommaSeparatedListOutputParser` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_قائمة_فاصلة_سيباراتيد_قائمة_اوتبوت_بارسير_بارس` | `langchain_core.output_parsers.list.CommaSeparatedListOutputParser.parse` | دالة |
@@ -87,14 +85,11 @@ pip install langchain-core
 | `لانج_تشين_كور_اوتبوت_بارسيرس_كسمل_XML_اوتبوت_بارسير` | `langchain_core.output_parsers.xml.XMLOutputParser` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_كسمل_XML_اوتبوت_بارسير_بارس` | `langchain_core.output_parsers.xml.XMLOutputParser.parse` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_كسمل_XML_اوتبوت_بارسير_جلب_فورمات_ينستروكتيونس` | `langchain_core.output_parsers.xml.XMLOutputParser.get_format_instructions` | دالة |
-| `لانج_تشين_كور_اوتبوت_بارسيرس_كسمل_أساس_ترانسفورم_اوتبوت_بارسير_قاموس_نص_أي` | `langchain_core.output_parsers.xml.BaseTransformOutputParser[dict[str, Any]]` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_كسمل_نيستيد_يليمينت` | `langchain_core.output_parsers.xml.nested_element` | دالة |
-| `لانج_تشين_كور_اوتبوت_بارسيرس_نص_أساس_ترانسفورم_اوتبوت_بارسير_نص` | `langchain_core.output_parsers.string.BaseTransformOutputParser[str]` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_نص_نص_اوتبوت_بارسير` | `langchain_core.output_parsers.string.StrOutputParser` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_نص_نص_اوتبوت_بارسير_بارس` | `langchain_core.output_parsers.string.StrOutputParser.parse` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_نص_نص_اوتبوت_بارسير_جلب_لك_ناميسباك` | `langchain_core.output_parsers.string.StrOutputParser.get_lc_namespace` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_نص_نص_اوتبوت_بارسير_يس_لك_سيرياليزابل` | `langchain_core.output_parsers.string.StrOutputParser.is_lc_serializable` | دالة |
-| `لانج_تشين_كور_اوتبوت_بارسيرس_وبيني_تولس_أساس_كومولاتيف_ترانسفورم_اوتبوت_بارسير_أي` | `langchain_core.output_parsers.openai_tools.BaseCumulativeTransformOutputParser[Any]` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_وبيني_تولس_بارس_تول_استدعاء` | `langchain_core.output_parsers.openai_tools.parse_tool_call` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_وبيني_تولس_بارس_تول_كالس` | `langchain_core.output_parsers.openai_tools.parse_tool_calls` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_وبيني_تولس_بيدانتيك_تولس_بارسير` | `langchain_core.output_parsers.openai_tools.PydanticToolsParser` | دالة |
@@ -105,7 +100,6 @@ pip install langchain-core
 | `لانج_تشين_كور_اوتبوت_بارسيرس_وبيني_تولس_جسون_اوتبوت_مفتاح_تولس_بارسير` | `langchain_core.output_parsers.openai_tools.JsonOutputKeyToolsParser` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_وبيني_تولس_جسون_اوتبوت_مفتاح_تولس_بارسير_بارس_نتيجة` | `langchain_core.output_parsers.openai_tools.JsonOutputKeyToolsParser.parse_result` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_وبيني_تولس_ماك_ينفاليد_تول_استدعاء` | `langchain_core.output_parsers.openai_tools.make_invalid_tool_call` | دالة |
-| `لانج_تشين_كور_اوتبوت_بارسيرس_وبيني_فونكتيونس_أساس_جينيراتيون_اوتبوت_بارسير_أي` | `langchain_core.output_parsers.openai_functions.BaseGenerationOutputParser[Any]` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_وبيني_فونكتيونس_اوتبوت_فونكتيونس_بارسير` | `langchain_core.output_parsers.openai_functions.OutputFunctionsParser` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_وبيني_فونكتيونس_اوتبوت_فونكتيونس_بارسير_بارس_نتيجة` | `langchain_core.output_parsers.openai_functions.OutputFunctionsParser.parse_result` | دالة |
 | `لانج_تشين_كور_اوتبوت_بارسيرس_وبيني_فونكتيونس_بيدانتيك_اتر_اوتبوت_فونكتيونس_بارسير` | `langchain_core.output_parsers.openai_functions.PydanticAttrOutputFunctionsParser` | دالة |
@@ -164,7 +158,6 @@ pip install langchain-core
 | `لانج_تشين_كور_برومبتس_أساس_أساس_برومبت_تيمبلات_ينفوك` | `langchain_core.prompts.base.BasePromptTemplate.ainvoke` | دالة |
 | `لانج_تشين_كور_برومبتس_أساس_أساس_برومبت_تيمبلات_ينفوك_2` | `langchain_core.prompts.base.BasePromptTemplate.invoke` | دالة |
 | `لانج_تشين_كور_برومبتس_أساس_افورمات_دوكومينت` | `langchain_core.prompts.base.aformat_document` | دالة |
-| `لانج_تشين_كور_برومبتس_أساس_رونابل_سيرياليزابل_قاموس_نص_أي_برومبت_قيمة` | `langchain_core.prompts.base.RunnableSerializable[dict[str, Any], PromptValue]` | دالة |
 | `لانج_تشين_كور_برومبتس_أساس_فورمات_دوكومينت` | `langchain_core.prompts.base.format_document` | دالة |
 | `لانج_تشين_كور_برومبتس_برومبت_برومبت_تيمبلات` | `langchain_core.prompts.prompt.PromptTemplate` | دالة |
 | `لانج_تشين_كور_برومبتس_برومبت_برومبت_تيمبلات_بر_ينيت_فاليداتيون` | `langchain_core.prompts.prompt.PromptTemplate.pre_init_validation` | دالة |
@@ -253,7 +246,6 @@ pip install langchain-core
 | `لانج_تشين_كور_برومبتس_ميساج_أساس_ميساج_برومبت_تيمبلات_جلب_لك_ناميسباك` | `langchain_core.prompts.message.BaseMessagePromptTemplate.get_lc_namespace` | دالة |
 | `لانج_تشين_كور_برومبتس_ميساج_أساس_ميساج_برومبت_تيمبلات_فورمات_ميساجيس` | `langchain_core.prompts.message.BaseMessagePromptTemplate.format_messages` | دالة |
 | `لانج_تشين_كور_برومبتس_ميساج_أساس_ميساج_برومبت_تيمبلات_يس_لك_سيرياليزابل` | `langchain_core.prompts.message.BaseMessagePromptTemplate.is_lc_serializable` | دالة |
-| `لانج_تشين_كور_برومبتس_نص_أساس_برومبت_تيمبلات_نص` | `langchain_core.prompts.string.BasePromptTemplate[str]` | دالة |
 | `لانج_تشين_كور_برومبتس_نص_تشيك_فاليد_تيمبلات` | `langchain_core.prompts.string.check_valid_template` | دالة |
 | `لانج_تشين_كور_برومبتس_نص_جلب_تيمبلات_فاريابليس` | `langchain_core.prompts.string.get_template_variables` | دالة |
 | `لانج_تشين_كور_برومبتس_نص_جينجا_2_فورماتير` | `langchain_core.prompts.string.jinja2_formatter` | دالة |
@@ -270,7 +262,6 @@ pip install langchain-core
 | `لانج_تشين_كور_برومبتس_نص_نص_برومبت_تيمبلات_فورمات` | `langchain_core.prompts.string.StringPromptTemplate.format` | دالة |
 | `لانج_تشين_كور_برومبتس_نص_نص_برومبت_تيمبلات_فورمات_برومبت` | `langchain_core.prompts.string.StringPromptTemplate.format_prompt` | دالة |
 | `لانج_تشين_كور_برومبتس_نص_يس_سوبسيكوينك` | `langchain_core.prompts.string.is_subsequence` | دالة |
-| `لانج_تشين_كور_برومبتس_يماج_أساس_برومبت_تيمبلات_يماج_URL` | `langchain_core.prompts.image.BasePromptTemplate[ImageURL]` | دالة |
 | `لانج_تشين_كور_برومبتس_يماج_يماج_برومبت_تيمبلات` | `langchain_core.prompts.image.ImagePromptTemplate` | دالة |
 | `لانج_تشين_كور_برومبتس_يماج_يماج_برومبت_تيمبلات_افورمات` | `langchain_core.prompts.image.ImagePromptTemplate.aformat` | دالة |
 | `لانج_تشين_كور_برومبتس_يماج_يماج_برومبت_تيمبلات_افورمات_برومبت` | `langchain_core.prompts.image.ImagePromptTemplate.aformat_prompt` | دالة |
@@ -374,7 +365,6 @@ pip install langchain-core
 | `لانج_تشين_كور_تولس_أساس_إنشاء_ستشيما_فروم_فونكتيون` | `langchain_core.tools.base.create_schema_from_function` | دالة |
 | `لانج_تشين_كور_تولس_أساس_تول_استثناء` | `langchain_core.tools.base.ToolException` | دالة |
 | `لانج_تشين_كور_تولس_أساس_جلب_كل_باسيموديل_انوتاتيونس` | `langchain_core.tools.base.get_all_basemodel_annotations` | دالة |
-| `لانج_تشين_كور_تولس_أساس_رونابل_سيرياليزابل_اتحاد_نص_قاموس_نص_أي_تول_استدعاء_أي` | `langchain_core.tools.base.RunnableSerializable[Union[str, dict[str, Any], ToolCall], Any]` | دالة |
 | `لانج_تشين_كور_تولس_أساس_ستشيما_انوتاتيون_خطأ` | `langchain_core.tools.base.SchemaAnnotationError` | دالة |
 | `لانج_تشين_كور_تولس_أساس_ينجيكتيد_تول_ارج` | `langchain_core.tools.base.InjectedToolArg` | دالة |
 | `لانج_تشين_كور_تولس_أساس_ينجيكتيد_تول_استدعاء_يد` | `langchain_core.tools.base.InjectedToolCallId` | دالة |
@@ -444,7 +434,6 @@ pip install langchain-core
 | `لانج_تشين_كور_ديسيسيونس_أساس_أساس_ديسيسيون_موديل` | `langchain_core.decisions.base.BaseDecisionModel` | دالة |
 | `لانج_تشين_كور_ديسيسيونس_أساس_أساس_ديسيسيون_موديل_ينفوك` | `langchain_core.decisions.base.BaseDecisionModel.ainvoke` | دالة |
 | `لانج_تشين_كور_ديسيسيونس_أساس_أساس_ديسيسيون_موديل_ينفوك_2` | `langchain_core.decisions.base.BaseDecisionModel.invoke` | دالة |
-| `لانج_تشين_كور_ديسيسيونس_أساس_رونابل_سيرياليزابل_كلاسيفير_ريكويست_كلاسيفير_ريسبونس` | `langchain_core.decisions.base.RunnableSerializable[ClassifierRequest, ClassifierResponse]` | دالة |
 | `لانج_تشين_كور_ديسيسيونس_أنواع_بوكس` | `langchain_core.decisions.types.Box` | دالة |
 | `لانج_تشين_كور_ديسيسيونس_أنواع_بوكس_انسوير` | `langchain_core.decisions.types.BoxAnswer` | دالة |
 | `لانج_تشين_كور_ديسيسيونس_أنواع_بوكس_كورديناتيس` | `langchain_core.decisions.types.BoxCoordinates` | دالة |
@@ -546,10 +535,8 @@ pip install langchain-core
 | `لانج_تشين_كور_رونابليس_أساس_رونابل_جينيراتور_ينفوك_2` | `langchain_core.runnables.base.RunnableGenerator.invoke` | دالة |
 | `لانج_تشين_كور_رونابليس_أساس_رونابل_سيرياليزابل` | `langchain_core.runnables.base.RunnableSerializable` | دالة |
 | `لانج_تشين_كور_رونابليس_أساس_رونابل_سيرياليزابل_إلى_جسون` | `langchain_core.runnables.base.RunnableSerializable.to_json` | دالة |
-| `لانج_تشين_كور_رونابليس_أساس_رونابل_سيرياليزابل_تسلسل_ينبوت_قائمة_اوتبوت` | `langchain_core.runnables.base.RunnableSerializable[Sequence[-Input], list[+Output]]` | دالة |
 | `لانج_تشين_كور_رونابليس_أساس_رونابل_سيرياليزابل_كونفيجورابل_التيرناتيفيس` | `langchain_core.runnables.base.RunnableSerializable.configurable_alternatives` | دالة |
 | `لانج_تشين_كور_رونابليس_أساس_رونابل_سيرياليزابل_كونفيجورابل_فيلدس` | `langchain_core.runnables.base.RunnableSerializable.configurable_fields` | دالة |
-| `لانج_تشين_كور_رونابليس_أساس_رونابل_سيرياليزابل_ينبوت_قاموس_نص_أي` | `langchain_core.runnables.base.RunnableSerializable[-Input, dict[str, Any]]` | دالة |
 | `لانج_تشين_كور_رونابليس_أساس_رونابل_طبّق` | `langchain_core.runnables.base.Runnable.map` | دالة |
 | `لانج_تشين_كور_رونابليس_أساس_رونابل_لامبدا` | `langchain_core.runnables.base.RunnableLambda` | دالة |
 | `لانج_تشين_كور_رونابليس_أساس_رونابل_لامبدا_اترانسفورم` | `langchain_core.runnables.base.RunnableLambda.atransform` | دالة |
@@ -623,7 +610,6 @@ pip install langchain-core
 | `لانج_تشين_كور_رونابليس_باسثراوغ_رونابل_اسيجن_ينفوك` | `langchain_core.runnables.passthrough.RunnableAssign.ainvoke` | دالة |
 | `لانج_تشين_كور_رونابليس_باسثراوغ_رونابل_اسيجن_ينفوك_2` | `langchain_core.runnables.passthrough.RunnableAssign.invoke` | دالة |
 | `لانج_تشين_كور_رونابليس_باسثراوغ_رونابل_باسثراوغ` | `langchain_core.runnables.passthrough.RunnablePassthrough` | دالة |
-| `لانج_تشين_كور_رونابليس_باسثراوغ_رونابل_باسثراوغ_أي` | `langchain_core.runnables.passthrough.RunnablePassthrough[Any]` | دالة |
 | `لانج_تشين_كور_رونابليس_باسثراوغ_رونابل_باسثراوغ_اترانسفورم` | `langchain_core.runnables.passthrough.RunnablePassthrough.atransform` | دالة |
 | `لانج_تشين_كور_رونابليس_باسثراوغ_رونابل_باسثراوغ_استريم` | `langchain_core.runnables.passthrough.RunnablePassthrough.astream` | دالة |
 | `لانج_تشين_كور_رونابليس_باسثراوغ_رونابل_باسثراوغ_اسيجن` | `langchain_core.runnables.passthrough.RunnablePassthrough.assign` | دالة |
@@ -643,9 +629,6 @@ pip install langchain-core
 | `لانج_تشين_كور_رونابليس_باسثراوغ_رونابل_بيك_يس_لك_سيرياليزابل` | `langchain_core.runnables.passthrough.RunnablePick.is_lc_serializable` | دالة |
 | `لانج_تشين_كور_رونابليس_باسثراوغ_رونابل_بيك_ينفوك` | `langchain_core.runnables.passthrough.RunnablePick.ainvoke` | دالة |
 | `لانج_تشين_كور_رونابليس_باسثراوغ_رونابل_بيك_ينفوك_2` | `langchain_core.runnables.passthrough.RunnablePick.invoke` | دالة |
-| `لانج_تشين_كور_رونابليس_باسثراوغ_رونابل_سيرياليزابل_قاموس_نص_أي_أي` | `langchain_core.runnables.passthrough.RunnableSerializable[dict[str, Any], Any]` | دالة |
-| `لانج_تشين_كور_رونابليس_باسثراوغ_رونابل_سيرياليزابل_قاموس_نص_أي_قاموس_نص_أي` | `langchain_core.runnables.passthrough.RunnableSerializable[dict[str, Any], dict[str, Any]]` | دالة |
-| `لانج_تشين_كور_رونابليس_باسثراوغ_رونابل_سيرياليزابل_وثير_وثير` | `langchain_core.runnables.passthrough.RunnableSerializable[~Other, ~Other]` | دالة |
 | `لانج_تشين_كور_رونابليس_باسثراوغ_يدينتيتي` | `langchain_core.runnables.passthrough.aidentity` | دالة |
 | `لانج_تشين_كور_رونابليس_باسثراوغ_يدينتيتي_2` | `langchain_core.runnables.passthrough.identity` | دالة |
 | `لانج_تشين_كور_رونابليس_برانتش_رونابل_برانتش` | `langchain_core.runnables.branch.RunnableBranch` | دالة |
@@ -716,7 +699,6 @@ pip install langchain-core
 | `لانج_تشين_كور_رونابليس_راوتير_راوتير_رونابل_ينفوك` | `langchain_core.runnables.router.RouterRunnable.ainvoke` | دالة |
 | `لانج_تشين_كور_رونابليس_راوتير_راوتير_رونابل_ينفوك_2` | `langchain_core.runnables.router.RouterRunnable.invoke` | دالة |
 | `لانج_تشين_كور_رونابليس_راوتير_راوتير_ينبوت` | `langchain_core.runnables.router.RouterInput` | دالة |
-| `لانج_تشين_كور_رونابليس_راوتير_رونابل_سيرياليزابل_راوتير_ينبوت_اوتبوت` | `langchain_core.runnables.router.RunnableSerializable[RouterInput, +Output]` | دالة |
 | `لانج_تشين_كور_رونابليس_ستشيما_أساس_تدفق_يفينت` | `langchain_core.runnables.schema.BaseStreamEvent` | دالة |
 | `لانج_تشين_كور_رونابليس_ستشيما_ستاندارد_تدفق_يفينت` | `langchain_core.runnables.schema.StandardStreamEvent` | دالة |
 | `لانج_تشين_كور_رونابليس_ستشيما_كوستوم_تدفق_يفينت` | `langchain_core.runnables.schema.CustomStreamEvent` | دالة |
@@ -755,7 +737,6 @@ pip install langchain-core
 | `لانج_تشين_كور_رونابليس_كونفيجورابل_رونابل_كونفيجورابل_فيلدس_كونفيجورابل_فيلدس` | `langchain_core.runnables.configurable.RunnableConfigurableFields.configurable_fields` | دالة |
 | `لانج_تشين_كور_رونابليس_كونفيجورابل_ماك_خيارات_سبيك` | `langchain_core.runnables.configurable.make_options_spec` | دالة |
 | `لانج_تشين_كور_رونابليس_كونفيجورابل_نص_ينوم` | `langchain_core.runnables.configurable.StrEnum` | دالة |
-| `لانج_تشين_كور_رونابليس_هيستوري_رونابل_بيندينج_أساس_أي_أي` | `langchain_core.runnables.history.RunnableBindingBase[Any, Any]` | دالة |
 | `لانج_تشين_كور_رونابليس_هيستوري_رونابل_ويث_ميساج_هيستوري` | `langchain_core.runnables.history.RunnableWithMessageHistory` | دالة |
 | `لانج_تشين_كور_رونابليس_هيستوري_رونابل_ويث_ميساج_هيستوري_جلب_اوتبوت_ستشيما` | `langchain_core.runnables.history.RunnableWithMessageHistory.get_output_schema` | دالة |
 | `لانج_تشين_كور_رونابليس_هيستوري_رونابل_ويث_ميساج_هيستوري_جلب_ينبوت_ستشيما` | `langchain_core.runnables.history.RunnableWithMessageHistory.get_input_schema` | دالة |
@@ -799,7 +780,6 @@ pip install langchain-core
 | `لانج_تشين_كور_ريتريفيرس_أساس_ريتريفير` | `langchain_core.retrievers.BaseRetriever` | دالة |
 | `لانج_تشين_كور_ريتريفيرس_أساس_ريتريفير_ينفوك` | `langchain_core.retrievers.BaseRetriever.ainvoke` | دالة |
 | `لانج_تشين_كور_ريتريفيرس_أساس_ريتريفير_ينفوك_2` | `langchain_core.retrievers.BaseRetriever.invoke` | دالة |
-| `لانج_تشين_كور_ريتريفيرس_رونابل_سيرياليزابل_نص_قائمة_دوكومينت` | `langchain_core.retrievers.RunnableSerializable[str, list[Document]]` | دالة |
 | `لانج_تشين_كور_ريتريفيرس_لانج_سميث_ريتريفير_بارامس` | `langchain_core.retrievers.LangSmithRetrieverParams` | دالة |
 | `لانج_تشين_كور_ستروكتوريد_كويري_ستروكتوريد_كويري` | `langchain_core.structured_query.StructuredQuery` | دالة |
 | `لانج_تشين_كور_ستروكتوريد_كويري_صفّي_ديريكتيف` | `langchain_core.structured_query.FilterDirective` | دالة |
@@ -1088,7 +1068,6 @@ pip install langchain-core
 | `لانج_تشين_كور_لانجواج_موديلس_أساس_أساس_لانجواج_موديل_ضبط_فيربوس` | `langchain_core.language_models.base.BaseLanguageModel.set_verbose` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_أساس_أساس_لانجواج_موديل_موديل_بوست_ينيت` | `langchain_core.language_models.base.BaseLanguageModel.model_post_init` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_أساس_أساس_لانجواج_موديل_ويث_ستروكتوريد_اوتبوت` | `langchain_core.language_models.base.BaseLanguageModel.with_structured_output` | دالة |
-| `لانج_تشين_كور_لانجواج_موديلس_أساس_رونابل_سيرياليزابل_اتحاد_برومبت_قيمة_نص_تسلسل_اتحاد_أساس_ميساج_قائمة_نص_صف_نص_اتحاد_نص_قائمة_اتحاد_نص_قاموس_نص_أي_نص_قاموس_نص_أي_لانجواج_موديل_اوتبوت_فار` | `langchain_core.language_models.base.RunnableSerializable[Union[PromptValue, str, Sequence[Union[BaseMessage, list[str], tuple[str, Union[str, list[Union[str, dict[str, Any]]]]], str, dict[str, Any]]]], ~LanguageModelOutputVar]` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_أساس_لانج_سميث_بارامس` | `langchain_core.language_models.base.LangSmithParams` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_تشات_موديل_تدفق_اسينك_بروجيكتيون` | `langchain_core.language_models.chat_model_stream.AsyncProjection` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_تشات_موديل_تدفق_اسينك_بروجيكتيون_بوش` | `langchain_core.language_models.chat_model_stream.AsyncProjection.push` | دالة |
@@ -1132,10 +1111,8 @@ pip install langchain-core
 | `لانج_تشين_كور_لانجواج_موديلس_تشات_موديلس_أساس_تشات_موديل_ويث_ستروكتوريد_اوتبوت` | `langchain_core.language_models.chat_models.BaseChatModel.with_structured_output` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_تشات_موديلس_أساس_تشات_موديل_ينفوك` | `langchain_core.language_models.chat_models.BaseChatModel.ainvoke` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_تشات_موديلس_أساس_تشات_موديل_ينفوك_2` | `langchain_core.language_models.chat_models.BaseChatModel.invoke` | دالة |
-| `لانج_تشين_كور_لانجواج_موديلس_تشات_موديلس_أساس_لانجواج_موديل_AI_ميساج` | `langchain_core.language_models.chat_models.BaseLanguageModel[AIMessage]` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_تشات_موديلس_اجينيرات_فروم_تدفق` | `langchain_core.language_models.chat_models.agenerate_from_stream` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_تشات_موديلس_جينيرات_فروم_تدفق` | `langchain_core.language_models.chat_models.generate_from_stream` | دالة |
-| `لانج_تشين_كور_لانجواج_موديلس_تشات_موديلس_رونابل_بيندينج_اتحاد_برومبت_قيمة_نص_تسلسل_اتحاد_أساس_ميساج_قائمة_نص_صف_نص_اتحاد_نص_قائمة_اتحاد_نص_قاموس_نص_أي_نص_قاموس_نص_أي_AI_ميساج` | `langchain_core.language_models.chat_models.RunnableBinding[Union[PromptValue, str, Sequence[Union[BaseMessage, list[str], tuple[str, Union[str, list[Union[str, dict[str, Any]]]]], str, dict[str, Any]]]], AIMessage]` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_تشات_موديلس_سيمبل_تشات_موديل` | `langchain_core.language_models.chat_models.SimpleChatModel` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_فاك_تشات_موديلس_باروت_فاك_تشات_موديل` | `langchain_core.language_models.fake_chat_models.ParrotFakeChatModel` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_فاك_تشات_موديلس_جينيريك_فاك_تشات_موديل` | `langchain_core.language_models.fake_chat_models.GenericFakeChatModel` | دالة |
@@ -1165,7 +1142,6 @@ pip install langchain-core
 | `لانج_تشين_كور_لانجواج_موديلس_لمس_أساس_LLM_قاموس` | `langchain_core.language_models.llms.BaseLLM.dict` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_لمس_أساس_LLM_ينفوك` | `langchain_core.language_models.llms.BaseLLM.ainvoke` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_لمس_أساس_LLM_ينفوك_2` | `langchain_core.language_models.llms.BaseLLM.invoke` | دالة |
-| `لانج_تشين_كور_لانجواج_موديلس_لمس_أساس_لانجواج_موديل_نص` | `langchain_core.language_models.llms.BaseLanguageModel[str]` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_لمس_إنشاء_أساس_إعادة_محاولة_مزخرف` | `langchain_core.language_models.llms.create_base_retry_decorator` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_لمس_اجيت_برومبتس` | `langchain_core.language_models.llms.aget_prompts` | دالة |
 | `لانج_تشين_كور_لانجواج_موديلس_لمس_اوبدات_ذاكرة_مؤقتة` | `langchain_core.language_models.llms.aupdate_cache` | دالة |
