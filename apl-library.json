@@ -1,18 +1,19 @@
 {
-  "name": "langchain_core",
-  "version": "1.0.0",
-  "title": "مكتبة langchain_core للغة APL",
-  "description": "نواة لانج تشين. كلمات عربية للغة APL تلف حزمة langchain_core.",
-  "entry": "langchain_core_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "langchain-core"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "langchain_core"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_core"
+ "name": "langchain_core",
+ "version": "1.0.0",
+ "title": "مكتبة langchain_core للغة APL",
+ "description": "نواة لانج تشين. كلمات عربية للغة APL تلف حزمة langchain_core.",
+ "entry": "langchain_core_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "langchain-core"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "langchain_core"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-langchain_core",
+ "package": "langchain-core"
 }
