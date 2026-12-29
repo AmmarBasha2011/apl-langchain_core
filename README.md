@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة langchain_core للغة APL
 
 نواة لانج تشين. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langchain_core`.
